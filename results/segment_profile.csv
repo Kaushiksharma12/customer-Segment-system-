@@ -1,0 +1,6 @@
+Cluster,Customers,Avg_Age,Avg_Income,Avg_Score,Pct_Female,Share_%,Segment
+0,81,42.7,55.3,49.5,59.3,40.5,"Balanced Mainstream (Average Income, Average Spending)"
+1,39,32.7,86.5,82.1,53.8,19.5,"Premium Big Spenders (High Income, High Spending)"
+2,22,25.3,25.7,79.4,59.1,11.0,"Enthusiastic Young Spenders (Low Income, High Spending)"
+3,35,41.1,88.2,17.1,45.7,17.5,"Cautious Affluents (High Income, Low Spending)"
+4,23,45.2,26.3,20.9,60.9,11.5,"Budget-Conscious Savers (Low Income, Low Spending)"
