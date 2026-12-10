@@ -1,7 +1,0 @@
-Scaling,Feature,Mean,Std,Min,Max
-Original,Income,60.56,26.2,15.0,137.0
-Original,Score,50.2,25.76,1.0,99.0
-StandardScaler,Income,0.0,1.0,-1.74,2.92
-StandardScaler,Score,0.0,1.0,-1.91,1.89
-MinMaxScaler,Income,0.37,0.21,0.0,1.0
-MinMaxScaler,Score,0.5,0.26,0.0,1.0
